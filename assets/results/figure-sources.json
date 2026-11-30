@@ -1,0 +1,44 @@
+{
+  "source_document": "Demonstrating_Quantum_Advantage_for_Wireless_Multi_user_Detection_using_One_Transmon_Qubit.pdf",
+  "source_sha256": "78e92ba7ba0e7a49fed4edda1c24d0971a5a69da7f22e1f3a0569b16c47b4aa0",
+  "export_method": "Crop original PDF figure regions; preserve vector content. PNGs are rendered from these crops without redrawing curves.",
+  "availability": "These are manuscript figure exports. The supplied code/data reconstruct the IBM comparison; complete simulation and phase-ablation workflows are not bundled.",
+  "figures": [
+    {
+      "file": "manuscript-fig2-goodput.pdf",
+      "figure": "Controlled simulation benchmark, manuscript Figure 2",
+      "source_page": 5,
+      "crop_points_from_top_left": [
+        65,
+        61,
+        531,
+        187
+      ],
+      "pdf_sha256": "206d4254dd448f2cabe50e5bf2d3dcefc64b6761294adbd12ae2728c2066adfc"
+    },
+    {
+      "file": "manuscript-fig3-ibm.pdf",
+      "figure": "IBM circuit comparison and duration contributions, manuscript Figure 3",
+      "source_page": 5,
+      "crop_points_from_top_left": [
+        65,
+        274,
+        531,
+        528
+      ],
+      "pdf_sha256": "99f1315f123fd9397a5f8539fd79bbdabbe5464596108f224952296d944b8336"
+    },
+    {
+      "file": "manuscript-fig4-ablation.pdf",
+      "figure": "Phase design and adaptive centering, manuscript Figure 4",
+      "source_page": 6,
+      "crop_points_from_top_left": [
+        185,
+        64,
+        410,
+        402
+      ],
+      "pdf_sha256": "cccf3c3dfe6ad8ec27946a1c640b7dc7c42fb300d733e8665059d97bd16bf82d"
+    }
+  ]
+}

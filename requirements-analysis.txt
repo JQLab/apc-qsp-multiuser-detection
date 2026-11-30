@@ -1,0 +1,3 @@
+# Validated with Python 3.11.16. No IBM account or Qiskit required.
+numpy==2.3.5
+matplotlib==3.11.2
