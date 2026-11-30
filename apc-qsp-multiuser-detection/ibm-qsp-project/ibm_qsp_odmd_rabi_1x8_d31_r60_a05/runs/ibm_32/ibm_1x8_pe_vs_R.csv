@@ -1,0 +1,73 @@
+mode,backend,K,method,R,d,trials,wrong_decisions,block_error,block_error_wilson_low,block_error_wilson_high,signal_queries_per_trial,last_time_ns,time_selection
+hardware,ibm_fez,2,QSP,5,31,32,26,0.8125,0.6469084479862404,0.9111045531043405,155,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,10,31,32,19,0.59375,0.42260024875382873,0.7448036515733456,310,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,15,31,32,15,0.46875,0.30869387108068835,0.6355048288102536,465,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,20,31,32,16,0.5,0.33630882869327483,0.6636911713067252,620,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,25,31,32,13,0.40625,0.2551963484266544,0.5773997512461713,775,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,30,31,32,15,0.46875,0.30869387108068835,0.6355048288102536,930,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,35,31,32,11,0.34375,0.20410437924433172,0.5168891202103778,1085,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,40,31,32,12,0.375,0.22933887309454212,0.5474559264692255,1240,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,45,31,32,10,0.3125,0.17952541633609734,0.4856667830095541,1395,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,50,31,32,10,0.3125,0.17952541633609734,0.4856667830095541,1550,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,55,31,32,10,0.3125,0.17952541633609734,0.4856667830095541,1705,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,QSP,60,31,32,10,0.3125,0.17952541633609734,0.4856667830095541,1860,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,5,31,32,24,0.75,0.5789344100575552,0.8674759908149096,155,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,10,31,32,25,0.78125,0.6124500635075647,0.8897616374739581,310,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,15,31,32,27,0.84375,0.682458504024696,0.9313557971749429,465,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,20,31,32,26,0.8125,0.6469084479862404,0.9111045531043405,620,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,25,31,32,26,0.8125,0.6469084479862404,0.9111045531043405,775,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,30,31,32,25,0.78125,0.6124500635075647,0.8897616374739581,930,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,35,31,32,26,0.8125,0.6469084479862404,0.9111045531043405,1085,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,40,31,32,25,0.78125,0.6124500635075647,0.8897616374739581,1240,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,45,31,32,25,0.78125,0.6124500635075647,0.8897616374739581,1395,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,50,31,32,24,0.75,0.5789344100575552,0.8674759908149096,1550,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,55,31,32,25,0.78125,0.6124500635075647,0.8897616374739581,1705,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,Direct Rabi,60,31,32,24,0.75,0.5789344100575552,0.8674759908149096,1860,,adaptive after prior Bayesian round
+hardware,ibm_fez,2,ODMD,5,31,32,32,1.0,0.8928208017449293,1.0,155,6.790910273620199,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,10,31,32,32,1.0,0.8928208017449293,1.0,310,9.029548115645447,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,15,31,32,31,0.96875,0.8425573617998744,0.9944621398359969,465,11.268185957670696,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,20,31,32,31,0.96875,0.8425573617998744,0.9944621398359969,620,13.506823799695944,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,25,31,32,31,0.96875,0.8425573617998744,0.9944621398359969,775,15.745461641721192,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,30,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,930,17.98409948374644,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,35,31,32,30,0.9375,0.7985287685584542,0.982689432968359,1085,20.22273732577169,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,40,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1240,22.461375167796938,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,45,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1395,24.700013009822186,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,50,31,32,30,0.9375,0.7985287685584542,0.982689432968359,1550,26.938650851847434,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,55,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1705,29.177288693872683,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,2,ODMD,60,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1860,31.41592653589793,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,QSP,5,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,155,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,10,31,32,25,0.78125,0.6124500635075647,0.8897616374739581,310,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,15,31,32,22,0.6875,0.5143332169904459,0.8204745836639026,465,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,20,31,32,21,0.65625,0.4831108797896222,0.7958956207556682,620,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,25,31,32,19,0.59375,0.42260024875382873,0.7448036515733456,775,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,30,31,32,17,0.53125,0.3644951711897464,0.6913061289193116,930,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,35,31,32,18,0.5625,0.3932559113685198,0.7183466888495963,1085,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,40,31,32,19,0.59375,0.42260024875382873,0.7448036515733456,1240,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,45,31,32,19,0.59375,0.42260024875382873,0.7448036515733456,1395,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,50,31,32,19,0.59375,0.42260024875382873,0.7448036515733456,1550,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,55,31,32,18,0.5625,0.3932559113685198,0.7183466888495963,1705,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,QSP,60,31,32,19,0.59375,0.42260024875382873,0.7448036515733456,1860,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,5,31,32,27,0.84375,0.682458504024696,0.9313557971749429,155,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,10,31,32,27,0.84375,0.682458504024696,0.9313557971749429,310,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,15,31,32,27,0.84375,0.682458504024696,0.9313557971749429,465,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,20,31,32,30,0.9375,0.7985287685584542,0.982689432968359,620,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,25,31,32,28,0.875,0.7193169451834978,0.9502986561251991,775,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,30,31,32,30,0.9375,0.7985287685584542,0.982689432968359,930,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,35,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1085,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,40,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1240,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,45,31,32,28,0.875,0.7193169451834978,0.9502986561251991,1395,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,50,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1550,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,55,31,32,28,0.875,0.7193169451834978,0.9502986561251991,1705,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,Direct Rabi,60,31,32,28,0.875,0.7193169451834978,0.9502986561251991,1860,,adaptive after prior Bayesian round
+hardware,ibm_fez,3,ODMD,5,31,32,32,1.0,0.8928208017449293,1.0,155,6.08094583213098,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,10,31,32,31,0.96875,0.8425573617998744,0.9944621398359969,310,7.432128122294705,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,15,31,32,32,1.0,0.8928208017449293,1.0,465,8.78331041245843,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,20,31,32,31,0.96875,0.8425573617998744,0.9944621398359969,620,10.134492702622154,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,25,31,32,31,0.96875,0.8425573617998744,0.9944621398359969,775,11.48567499278588,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,30,31,32,30,0.9375,0.7985287685584542,0.982689432968359,930,12.836857282949605,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,35,31,32,30,0.9375,0.7985287685584542,0.982689432968359,1085,14.188039573113329,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,40,31,32,31,0.96875,0.8425573617998744,0.9944621398359969,1240,15.539221863277055,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,45,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1395,16.89040415344078,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,50,31,32,30,0.9375,0.7985287685584542,0.982689432968359,1550,18.241586443604504,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,55,31,32,29,0.90625,0.7578184527161212,0.9675984487016337,1705,19.59276873376823,prefix of the R=60 offline-optimized grid
+hardware,ibm_fez,3,ODMD,60,31,32,30,0.9375,0.7985287685584542,0.982689432968359,1860,20.943951023931955,prefix of the R=60 offline-optimized grid

@@ -1,0 +1,352 @@
+[
+  {
+    "path": "ibm-qsp-project/figures/ibm_1x8_pe_vs_R_large_text.pdf",
+    "bytes": 13770,
+    "sha256": "1eff10fd5b98c6415205c5d3f02e602c8204f9862fe3f76324d7533eff7ca038"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_1x8_pe_vs_R_large_text.png",
+    "bytes": 122457,
+    "sha256": "7812fe3e522bfa356991ef98cb4bb861308687bf2901b4c6695ba7bdc50a3a09"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_1x8_posterior_vs_R_large_text.pdf",
+    "bytes": 16886,
+    "sha256": "22a318367553529832259cc4bf24b6edc8b6ac2b19eed08b305ab69e5e46cc65"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_1x8_posterior_vs_R_large_text.png",
+    "bytes": 161843,
+    "sha256": "47a3afa5c07dc81eb40540776d468cedcb55d2689cf36d659674d78e99981be4"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_1x8_timing_components_bar_large_text.pdf",
+    "bytes": 12835,
+    "sha256": "07930c50adf86cf4606af979c4f32636750cc0cee1e2491e23444937d12636dd"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_1x8_timing_components_bar_large_text.png",
+    "bytes": 101234,
+    "sha256": "0626eb9157f3d2cd652bdc0753303a00a5935e8aa4849e94aaca822747f8124d"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_1x8_timing_components_bar_matched_1x4.pdf",
+    "bytes": 12835,
+    "sha256": "85a178cc8ba1a017d4e0715e400d8cc8ce79df1b27bc179afe8c4cdaa96d120f"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_1x8_timing_components_bar_matched_1x4.png",
+    "bytes": 111568,
+    "sha256": "331b9e6eedfc29adfadfed06b3f408f23f8f74c7ad95d687f12246ac21889fbc"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_pe_vs_R_large_text.pdf",
+    "bytes": 13587,
+    "sha256": "356dde66a5f1d87bacad7f20b05ce28f3c68fd6fc2beb300b258125ad3811c0c"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_pe_vs_R_large_text.png",
+    "bytes": 127083,
+    "sha256": "7ec6021c87625e04ba1cb0e6af562baeb6cb639ee8c1c51ca3240564820f5987"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_posterior_vs_R_large_text.pdf",
+    "bytes": 13239,
+    "sha256": "bf09b9bf5ccf68e0d20ef47dff363ca1882d060d957a256167aea6ab8b72d152"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_posterior_vs_R_large_text.png",
+    "bytes": 151452,
+    "sha256": "fe5178185530898e6762f1c2e874266135d51efb327a99a10a4c5ac385594637"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_timing_components_bar_large_text.pdf",
+    "bytes": 12719,
+    "sha256": "0e80192031b4e6e5e28e1b3265c7ab3e54a6907ccb06257e82140bb101a41a42"
+  },
+  {
+    "path": "ibm-qsp-project/figures/ibm_timing_components_bar_large_text.png",
+    "bytes": 93316,
+    "sha256": "66d61b0804b92748abe1e36d8429e917e3667cf2c6e238164e65ca3af144c7b1"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_na_odmd_redecode_qubit_jmld/plot_three_receivers.py",
+    "bytes": 8725,
+    "sha256": "bdf72be0dbd2b94a73d0166ac87f4e0be2f159f056d05aa2f5a9e9c2e048f357"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_na_odmd_redecode_qubit_jmld/redecode.py",
+    "bytes": 8819,
+    "sha256": "50cf25cec70f68bd29f8d95484789c20b12340977ab09c9b0a6db8aeb9a78a52"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_na_odmd_redecode_qubit_jmld/results_1x4/ibm_1x4_qubit_jmld_by_round.csv",
+    "bytes": 4367,
+    "sha256": "52e303de4c6bdf6cc5c4f94fb2cae2b32599c6eaa733f3f3b7415b94457e8e7a"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_na_odmd_redecode_qubit_jmld/results_1x4/ibm_1x4_qubit_jmld_trial_decisions.csv",
+    "bytes": 50716,
+    "sha256": "6945712026a66360380eb171d350a23a84b75fdeb69c1d62fdb5eafb66e84a62"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_na_odmd_redecode_qubit_jmld/results_1x8/ibm_1x8_qubit_jmld_by_round.csv",
+    "bytes": 26006,
+    "sha256": "1bdb5ab35539353f8c83505c8b7896ffc2df764458e8eaac36dd935a0fa52570"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_na_odmd_redecode_qubit_jmld/results_1x8/ibm_1x8_qubit_jmld_trial_decisions.csv",
+    "bytes": 338087,
+    "sha256": "1252ace34e1ddf756d8f390cb06cef6ed4ff30a3f6bd2b1c3c9f7c7dfe83db08"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_na_odmd_redecode_qubit_jmld/results_three_receivers_subfloats/final_results.csv",
+    "bytes": 539,
+    "sha256": "3676a85bd1c0deb98e9762adbafb6d783c80bb90209e70e006cbadf5bcbe2f32"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_na_odmd_redecode_qubit_jmld/results_three_receivers_subfloats/ibm_three_receivers_by_round.csv",
+    "bytes": 17077,
+    "sha256": "770645d769b0077fa1f894963f1f7fb4294d4a2ed1569451ff7808e5f0fa8937"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/classical_benchmarks.py",
+    "bytes": 3110,
+    "sha256": "8fde8ccd18c8037b79c46ba391947e1c9da3d7afa41c417840854998d6272eb2"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/collision_free_modulation.py",
+    "bytes": 4727,
+    "sha256": "b29c3b5aed6d28cb20ea333b82d9862004540cfbb4ea101a05bd3c7e879e08e3"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/historical_t2.json",
+    "bytes": 520,
+    "sha256": "c1406ca4872c7cd960687709bc8f937e21fa911aad575126d2507dcdc3eaa964"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/model.py",
+    "bytes": 7040,
+    "sha256": "98cf0db23c7201f4ea00206895bac481d9ff5d199cdb94e2f902c7b5d4508f8f"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/phases_d31.json",
+    "bytes": 1153,
+    "sha256": "dd1d0d071dd516d2c9bd31763c085000f381363721cd9b36419246c64f04ab14"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/plot_ibm_results.py",
+    "bytes": 13570,
+    "sha256": "55bc114601be07cc538243f4dabef37952dd4dacebfdcc15c1b5028dc5588e47"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/prepare.py",
+    "bytes": 3673,
+    "sha256": "3229a82ac6c5117ed4aa886f27a75b5f3251efb94481265c038a99449c8c0313"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/receivers.py",
+    "bytes": 7246,
+    "sha256": "be7d919a89267a6111f5f83bc96aa3458fdccb868256da49625d24db92c131bd"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/requirements.txt",
+    "bytes": 75,
+    "sha256": "a4afb6d94ca7b9004c17a72276a2807fbd8fb16399f5ff01965dc0f769ebd95a"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/run.py",
+    "bytes": 37971,
+    "sha256": "80e4ff7951e2c446bc3e434b7b213fe8b0fec46ff1303d0d68ecadcd6d3004a0"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/ibm_job_delay.csv",
+    "bytes": 398,
+    "sha256": "d37e02346f5a355d1ae5ceb9764e9ef1597ba4d2d4dace1752a3f0012ddf2607"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/ibm_posterior_vs_R.csv",
+    "bytes": 3839,
+    "sha256": "84773fa67bb5a96e90a997bbeb8585907edea5783a3c0ef54507d982cf792dc9"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/ibm_timing_components_vs_R.csv",
+    "bytes": 2691,
+    "sha256": "06afd1eed156a612600fd07b95c2ce00f39d258261ca24cd30842b354203c5f0"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/job_timing.csv",
+    "bytes": 6613,
+    "sha256": "c834825fb0b4e29320f00389f11716e6ab8f8894f4cd22debf2b343bb2e2d80b"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/odmd_prefix_pe.csv",
+    "bytes": 2766,
+    "sha256": "a794a7c26d7250453e1e442637a69b6612da2a8d7dc8266d8da0e37d4f0472ff"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/pe_by_round.csv",
+    "bytes": 7774,
+    "sha256": "15a7609991087d0a7ad37a4797ec71b39457cc7295db3bcf55512e1529eeb974"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/posterior_trace.csv",
+    "bytes": 113378,
+    "sha256": "925118ca8c76e8b3bd43a52509513248557ca113defd868d133d9d57002f048b"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/state.json",
+    "bytes": 382446,
+    "sha256": "810b59d76b88bd49d747e403b6e275fe9b29747b18421dae6be9a7745e40ed52"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/summary.csv",
+    "bytes": 972,
+    "sha256": "bfa6616075a10506ec396d1f08c76a4326638d9f77d4ec3b51a5171b5fec4ce1"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/runs/ibm_32/timing_breakdown.csv",
+    "bytes": 1654,
+    "sha256": "57c2500a36a9ad467062517e960e6dabb0b391a8a641d37517fe3c6acf6f5923"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x4_d31_r10/test_project.py",
+    "bytes": 7583,
+    "sha256": "07c9da279630155fc6030beba62f0d7140c0e28e42165be6e235778982b50d30"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/classical_benchmarks.py",
+    "bytes": 3110,
+    "sha256": "8fde8ccd18c8037b79c46ba391947e1c9da3d7afa41c417840854998d6272eb2"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/collision_free_modulation.py",
+    "bytes": 4727,
+    "sha256": "b29c3b5aed6d28cb20ea333b82d9862004540cfbb4ea101a05bd3c7e879e08e3"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/historical_t2.json",
+    "bytes": 520,
+    "sha256": "c1406ca4872c7cd960687709bc8f937e21fa911aad575126d2507dcdc3eaa964"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/model.py",
+    "bytes": 7039,
+    "sha256": "86ae0648535231299b77bb7724258147672d272479a9d0d4190e7a86d2ee6482"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/phases_d31.json",
+    "bytes": 1153,
+    "sha256": "dd1d0d071dd516d2c9bd31763c085000f381363721cd9b36419246c64f04ab14"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/plot_ibm_results.py",
+    "bytes": 13712,
+    "sha256": "b0ca7fc83524e9092abde586ba30c6afa4624cb8813351b8502cf869e06f86d8"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/prepare.py",
+    "bytes": 3673,
+    "sha256": "75222c4d087ca853552c4e510abd52c6b8b96bbfb19c5a1f17f68c7247f0f728"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/receivers.py",
+    "bytes": 7237,
+    "sha256": "7d45db2d266bf0301b7ea332b2bc116182c32f345af80e6909af7d283747bbcf"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/requirements.txt",
+    "bytes": 75,
+    "sha256": "a4afb6d94ca7b9004c17a72276a2807fbd8fb16399f5ff01965dc0f769ebd95a"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/run.py",
+    "bytes": 37964,
+    "sha256": "bfe97b4a2973ea586757876a1892e5a4ae6943571198ca762e5ec6ced1d9e898"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/ibm_1x8_pe_vs_R.csv",
+    "bytes": 9712,
+    "sha256": "b7cadef5b823068e7046021ba9ee62d316e68382c735ad842946fdf22b90b495"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/ibm_1x8_posterior_vs_R.csv",
+    "bytes": 23098,
+    "sha256": "f633e0d64e3a133edc320ce38f93acd15734927bb78da99b2efc50c6af9fe81e"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/ibm_1x8_timing_components.csv",
+    "bytes": 16321,
+    "sha256": "270543ffc182e387552819ef223b5a924e58f27a0bce625cafce6b46d091b6f5"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/ibm_job_delay.csv",
+    "bytes": 395,
+    "sha256": "7cbbe5570f24b6ff817a8c4e02d5638ccdb4e1d702d6272c3f8c311610d3f16f"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/ibm_posterior_vs_R.csv",
+    "bytes": 23098,
+    "sha256": "f633e0d64e3a133edc320ce38f93acd15734927bb78da99b2efc50c6af9fe81e"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/ibm_timing_components_vs_R.csv",
+    "bytes": 16321,
+    "sha256": "270543ffc182e387552819ef223b5a924e58f27a0bce625cafce6b46d091b6f5"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/job_timing.csv",
+    "bytes": 36653,
+    "sha256": "ce7b31d6e7a37644054f3c8d88400df764b432026da5825b1872f2e7c17c7ce0"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/odmd_prefix_pe.csv",
+    "bytes": 16884,
+    "sha256": "31a289ad70cf23298e5fbb2ff5569e3394a3e9f387312e1fd3090bd23a09d756"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/pe_by_round.csv",
+    "bytes": 47280,
+    "sha256": "5290a0976a8623135b1109381afa2c9eaee28179badc1e7e014ea88ceb892cec"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/posterior_trace.csv",
+    "bytes": 708295,
+    "sha256": "3d5077269dad5d0908ee65c165eb28f9e6f14ca30c7f4c6aa46f50dfe7df386e"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/state.json",
+    "bytes": 2156042,
+    "sha256": "a5459b4b824f169ac092f4c1a18eeec6f58b92b007b5a316e6171d324e14c0e7"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/summary.csv",
+    "bytes": 983,
+    "sha256": "071f84322186d7c52e9bf540afaf96d8191b4573c0e67a870282e378c985d4e3"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/runs/ibm_32/timing_breakdown.csv",
+    "bytes": 1686,
+    "sha256": "fa9405e71c3e030d66b14b13e98225f3fc157375309a537d8b660558b018a19f"
+  },
+  {
+    "path": "ibm-qsp-project/ibm_qsp_odmd_rabi_1x8_d31_r60_a05/test_project.py",
+    "bytes": 7645,
+    "sha256": "01ac52e7e173e092e96de03ed39ce83b40643a527ba4b783528e501fa0d0863f"
+  },
+  {
+    "path": "ibm-qsp-project/match_timing_1x8_to_1x4.py",
+    "bytes": 1718,
+    "sha256": "9f203b1a35aee55a300971398a1e8f08873798065219a9744b6fa1dd10c81ebd"
+  },
+  {
+    "path": "ibm-qsp-project/plot_hardware_figures.py",
+    "bytes": 9412,
+    "sha256": "0e64e3290dd716cfeeb543d86f51582a25cb3b59c29792d9300ee20e06f50534"
+  },
+  {
+    "path": "ibm-qsp-project/README.md",
+    "bytes": 4697,
+    "sha256": "ed8fbd3215648aed44c66cc0f7d7158e001527553925ee6be8af78fb555695cd"
+  }
+]

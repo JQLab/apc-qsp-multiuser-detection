@@ -1,0 +1,17 @@
+{
+  "T2_us": 328.20117403127284,
+  "provenance": {
+    "source": "ibm_parallel_qsp_timing_project/outputs/repeated_qsp_timing/run_summary.json",
+    "backend": "ibm_marrakesh",
+    "physical_qubits": [
+      2,
+      35
+    ],
+    "t2_seconds": {
+      "2": 0.0003687100163458118,
+      "35": 0.0003282011740312728
+    },
+    "reference_policy": "minimum T2 of the two measured physical qubits",
+    "scope": "historical reference applied homogeneously; not a calibration of all Q sensing qubits"
+  }
+}
