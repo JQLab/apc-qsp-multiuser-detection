@@ -2,7 +2,7 @@
 
 **Single-transmon multiuser detection**
 
-[Quick start](#quick-start) · [Selected results](#selected-results) · [IBM results](#ibm-results) · [Reproduce figures](docs/reproduce.md) · [Data](docs/data-provenance.md) · [Citation](CITATION.cff)
+[Quick start](#quick-start) · [Simulation results](#simulation-results) · [IBM results](#ibm-results) · [Reproduce figures](docs/reproduce.md) · [Data](docs/data-provenance.md) · [Citation](CITATION.cff)
 
 APC-QSP uses a fixed quantum signal processing sequence and posterior-guided measurements to distinguish multiuser symbol combinations. Each round combines **31 coherent signal queries before one binary readout**; the classical posterior guides the next round.
 
@@ -12,9 +12,9 @@ APC-QSP uses a fixed quantum signal processing sequence and posterior-guided mea
 
 Research code and saved IBM Quantum results for **“Demonstrating Quantum Advantage for Wireless Multi-user Detection using One Transmon Qubit”** by Shiqian Guo, Yuyang Zhang, Brent Clelland, Weijian Chen, and Jianqing Liu, North Carolina State University.
 
-This repository contains the **gate-encoded IBM circuit comparison** and its posterior analysis, together with selected result figures from the manuscript. The complete controlled simulation, phase-ablation, and phase-synthesis workflows are separate from the supplied code and data. See the [figure coverage map](docs/figure-map.md).
+This repository contains the **gate-encoded IBM circuit comparison** and its posterior analysis, together with simulation result figures from the manuscript. The complete controlled simulation, phase-ablation, and phase-synthesis workflows are separate from the supplied code and data. See the [figure coverage map](docs/figure-map.md).
 
-## Selected results
+## Simulation results
 
 The figures below highlight the benchmark performance, IBM comparison, and contributions of phase design and adaptive centering. They are exported from the manuscript's original figures. The saved IBM comparison can be reconstructed from this repository; the simulation and phase-ablation source data and workflows are not bundled.
 
