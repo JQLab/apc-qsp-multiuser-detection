@@ -1,4 +1,0 @@
-method,jobs,K_cases_batched_in_same_jobs,ibm_circuits_execution_s,client_wait_s_includes_queue_network_execution,host_planning_and_update_s_shared_batch,ibm_qpu_charge_s_as_saved,charge_status_pending_jobs
-QSP,10,"2,3",0.163838208,73.3546018,0.1856208,20,1
-ODMD,1,"2,3",5.13367808,41.1209577,0.0012829000000000002,9,0
-Direct Rabi,10,"2,3",5.127959552,74.37983340000001,0.23039289999999998,30,0
